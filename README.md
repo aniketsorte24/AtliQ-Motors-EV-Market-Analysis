@@ -353,7 +353,7 @@ The dashboard demonstrates several Power BI capabilities:
 
 ## State Comparison
 
-![State Comparison](images/state-comparison.png)
+![State Comparison](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/State%20Comparison.png)
 
 > Replace the image paths above with the actual screenshots you upload to the `images` folder in your GitHub repository.
 
