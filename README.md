@@ -345,7 +345,7 @@ The dashboard demonstrates several Power BI capabilities:
 
 ## Manufacturer Analysis
 
-![Manufacturer Analysis](images/manufacturer-analysis.png)
+![Manufacturer Analysis](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/Makers%20Analysis(TOP).png)
 
 ## State Analysis
 
