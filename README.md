@@ -349,7 +349,7 @@ The dashboard demonstrates several Power BI capabilities:
 
 ## State Analysis
 
-![State Analysis](images/state-analysis.png)
+![State Analysis](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/State%20Analysis(TOP).png)
 
 ## State Comparison
 
