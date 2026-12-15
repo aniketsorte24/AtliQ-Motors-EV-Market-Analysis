@@ -341,7 +341,7 @@ The dashboard demonstrates several Power BI capabilities:
 
 ## Executive Summary
 
-![Executive Summary](images/executive-summary.png)
+![Executive Summary](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/Executive%20Summary.png)
 
 ## Manufacturer Analysis
 
