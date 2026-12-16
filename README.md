@@ -111,7 +111,7 @@ The dataset contains information related to:
 
 ---
 
-# 🎓 Skills Demonstrated
+## 🎓 Skills Demonstrated
 
 This project demonstrates practical experience in:
 
@@ -123,19 +123,17 @@ This project demonstrates practical experience in:
 * KPI Development
 * Business Analytics
 * Market Analysis
-* Time-Series Analysis
-* Competitive Analysis
-* Geographic Analysis
 * Storytelling with Data
 
 ---
 
-# 📌 Project Outcome
+## 🔍 Key Insights from the Dashboard
 
-The final dashboard transforms EV sales data into an interactive analytical solution covering:
-
-**Market → Manufacturer → State → State Comparison**
-
-This provides a structured view of the Indian EV market and demonstrates how data analytics and business intelligence can be used to support real-world strategic decisions.
+* Ola Electric has consistently dominated the top position in 2-Wheelers sales from 2023 to 2024.
+* Tata Motors has been the top seller in 4-wheeler EV sales every quarter from 2022 to 2024.
+* The CAGR is highest for BMW India from 2022-24 in the 4-Wheelers category (1141%).
+* Meghalaya has the highest CAGR among all states (28.47%).
+* Maharashtra has higher projected sales in 2030 in the 2-wheelers category, but Karnataka has higher projected sales in the 4-wheelers category.
+* Goa has the highest penetration rate in the 2-Wheeler vehicle category in 2024, but its charging infrastructure is lacking (only 113 public charging stations),    as well as EV sales (19,684 in total EV sales from 2022-24). Goa also has lower projected sales in 2030 due to low EV sales.
 
 ---
