@@ -46,11 +46,11 @@ Create a dashboard following the stakeholder mock-up, ensuring it is self-explan
 
 9. What is the projected number of EV sales (including 2-wheelers and 4wheelers) for the top 10 states by penetration rate in 2030, based on the compounded annual    growth rate (CAGR) from previous years? 
 
-10.Estimate the revenue growth rate of 4-wheeler and 2-wheelers EVs in India for 2022 vs 2024 and 2023 vs 2024, assuming an average unit price. 
-   | Vehicle_Category | Average Price |
-   | ---------------- | ------------- |
-   | 2-Wheelers       |         85000 |
-   | 4-wheelers       |       1500000 |
+10. Estimate the revenue growth rate of 4-wheeler and 2-wheelers EVs in India for 2022 vs 2024 and 2023 vs 2024, assuming an average unit price. 
+         | Vehicle_Category | Average Price |
+         | ---------------- | ------------- |
+         | 2-Wheelers       |         85000 |
+         | 4-wheelers       |       1500000 |
 
 ---   
 
