@@ -134,6 +134,6 @@ This project demonstrates practical experience in:
 * The CAGR is highest for BMW India from 2022-24 in the 4-Wheelers category (1141%).
 * Meghalaya has the highest CAGR among all states (28.47%).
 * Maharashtra has higher projected sales in 2030 in the 2-wheelers category, but Karnataka has higher projected sales in the 4-wheelers category.
-* Goa has the highest penetration rate in the 2-Wheeler vehicle category in 2024, but its charging infrastructure is lacking (only 113 public charging stations),    as well as EV sales (19,684 in total EV sales from 2022-24). Goa also has lower projected sales in 2030 due to low EV sales.
+* Goa has the highest penetration rate in the 2-Wheeler vehicle category in 2024. Goa has lower projected sales in 2030 due to low EV sales.
 
 ---
