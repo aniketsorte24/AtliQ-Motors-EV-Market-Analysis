@@ -1,7 +1,5 @@
 # 🚗 AtliQ Motors India — EV Market Analysis
 
-Live Dashboard Link : [Link](https://app.powerbi.com/groups/me/reports/e3e63a1a-7dd2-426d-97d3-a9baadc2518e/7d4f66b83ea09c6e8900?experience=power-bi)
-
 ## 📊 Project Overview
 
 **AtliQ Motors India — EV Market Analysis** is an end-to-end **Electric Vehicle (EV) market analysis project** developed using **SQL and Power BI**.
@@ -19,19 +17,7 @@ The dashboard focuses on four major analytical areas:
 
 ## 🎯 Business Problem
 
-AtliQ Motors is an established EV manufacturer looking to expand its presence in the Indian market.
-
-Although the company has a strong position internationally, its presence in India is relatively limited. Therefore, management needs to understand:
-
-* How the Indian EV market is growing
-* Which manufacturers are leading the market
-* Which manufacturers are gaining or losing market presence
-* Which states have stronger EV adoption
-* How EV penetration differs across states
-* Which states show stronger future growth potential
-* How 2-wheelers and 4-wheelers contribute to the market
-
-This project converts raw EV sales data into an interactive business intelligence dashboard to support these decisions.
+AtliQ Motors is an automotive giant from the USA specializing in electric vehicles (EV). In the last 5 years, their market share rose to 25% in electric and hybrid vehicles segment in North America. As a part of their expansion plans, they wanted to launch their bestselling models in India where their market share is less than 2%. The chief of AtliQ Motors India wanted to do a detailed market study of existing EV/Hybrid market in India before proceeding further. 
 
 ---
 
@@ -355,36 +341,6 @@ The dashboard demonstrates several Power BI capabilities:
 
 ![State Comparison](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/State%20Comparison.png)
 
-> Replace the image paths above with the actual screenshots you upload to the `images` folder in your GitHub repository.
-
----
-
-# 📁 Repository Structure
-
-```text
-AtliQ-Motors-EV-Market-Analysis/
-│
-├── README.md
-│
-├── data/
-│   └── EV_Market_Data.csv
-│
-├── sql/
-│   └── EV_Market_Analysis.sql
-│
-├── powerbi/
-│   └── AtliQ_Motors_EV_Analysis.pbix
-│
-├── images/
-│   ├── executive-summary.png
-│   ├── manufacturer-analysis.png
-│   ├── state-analysis.png
-│   └── state-comparison.png
-│
-└── documentation/
-    └── Project_Documentation.pdf
-```
-
 ---
 
 # 💼 Business Value
@@ -404,30 +360,6 @@ The analysis can support:
 * Sales planning
 * Market expansion
 * Investment prioritization
-
----
-
-# 🚀 Project Workflow
-
-```text
-Raw EV Data
-     ↓
-Data Understanding
-     ↓
-Data Cleaning & Transformation
-     ↓
-SQL Analysis
-     ↓
-Data Modeling
-     ↓
-DAX Measures
-     ↓
-Power BI Dashboard
-     ↓
-Business Insights
-     ↓
-Strategic Recommendations
-```
 
 ---
 
@@ -460,18 +392,3 @@ The final dashboard transforms EV sales data into an interactive analytical solu
 This provides a structured view of the Indian EV market and demonstrates how data analytics and business intelligence can be used to support real-world strategic decisions.
 
 ---
-
-# 👨‍💻 Author
-
-**Aniket Sorte**
-
-Data Analyst | SQL | Power BI | Python
-
-📌 GitHub: [Add your GitHub profile](https://github.com/)
-📌 LinkedIn: [Add your LinkedIn profile](https://linkedin.com/)
-
----
-
-## ⭐ If you found this project useful
-
-Feel free to ⭐ star the repository and explore the dashboard, SQL analysis and documentation.
