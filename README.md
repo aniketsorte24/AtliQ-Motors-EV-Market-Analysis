@@ -50,7 +50,6 @@ Create a dashboard following the stakeholder mock-up, ensuring it is self-explan
 
 | Tool            | Purpose                                 |
 | --------------- | --------------------------------------- |
-| **SQL**         | Data querying and analysis              |
 | **Power BI**    | Interactive dashboard and visualization |
 | **DAX**         | Measures, KPIs and calculated metrics   |
 | **Power Query** | Data transformation and preparation     |
