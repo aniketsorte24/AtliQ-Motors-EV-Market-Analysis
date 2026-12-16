@@ -26,7 +26,7 @@ As a data analyst, I was provided with sample data and a PDF containing business
 Develop metrics based on the questions provided by the business stakeholders.
 Create a dashboard following the stakeholder mock-up, ensuring it is self-explanatory and easy to understand.
 
-# 📌 Key Business Questions
+## 📌 Key Business Questions
 
 1. List the top 3 and bottom 3 makers for the fiscal years 2023 and 2024 in terms of the number of 2-wheelers sold. 
 
@@ -42,11 +42,13 @@ Create a dashboard following the stakeholder mock-up, ensuring it is self-explan
 
 7. What are the peak and low season months for EV sales based on the data from 2022 to 2024? 
 
-8. What is the projected number of EV sales (including 2-wheelers and 4wheelers) for the top 10 states by penetration rate in 2030, based on the compounded annual    growth rate (CAGR) from previous years? 
+8. What is the projected number of EV sales (including 2-wheelers and 4wheelers) for the top 10 states by penetration rate in 2030, based on the compounded annual    growth rate (CAGR) from previous years?
+
+   Key Business Questions And answers - [Link](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/Business%20Questions%20and%20Answer.pdf)
 
 ---   
 
-# 🛠️ Tools & Technologies
+## 🛠️ Tools & Technologies
 
 | Tool            | Purpose                                 |
 | --------------- | --------------------------------------- |
@@ -58,7 +60,7 @@ Create a dashboard following the stakeholder mock-up, ensuring it is self-explan
 
 ---
 
-# 🗂️ Dataset
+## 🗂️ Dataset
 
 The analysis uses EV sales data covering the period:
 
@@ -89,7 +91,7 @@ The dataset contains information related to:
 
 ---
 
-# 🖥️ Dashboard Preview
+## 🖥️ Dashboard Preview
 
 ## Executive Summary
 
@@ -106,26 +108,6 @@ The dataset contains information related to:
 ## State Comparison
 
 ![State Comparison](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/State%20Comparison.png)
-
----
-
-# 💼 Business Value
-
-The dashboard can help AtliQ Motors answer strategic questions such as:
-
-> **Where should AtliQ Motors focus its expansion efforts?**
-
-By combining manufacturer performance, state-level EV adoption, CAGR, penetration and projected sales, decision-makers can identify markets with stronger potential.
-
-The analysis can support:
-
-* Market entry decisions
-* State prioritization
-* Competitor benchmarking
-* Product strategy
-* Sales planning
-* Market expansion
-* Investment prioritization
 
 ---
 
