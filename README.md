@@ -4,7 +4,7 @@ Live Dashboard - [Link](https://app.powerbi.com/groups/me/reports/e3e63a1a-7dd2-
 
 ## 📊 Project Overview
 
-**AtliQ Motors India — EV Market Analysis** is an end-to-end **Electric Vehicle (EV) market analysis project** developed using **SQL and Power BI**.
+**AtliQ Motors India — EV Market Analysis** is an **Electric Vehicle (EV) market analysis project** developed using **Power BI**.
 
 The objective of this project is to analyze India's EV market across **vehicle categories, manufacturers, fiscal years, and states**, and generate actionable insights that could support AtliQ Motors in evaluating its potential expansion in the Indian EV market.
 
