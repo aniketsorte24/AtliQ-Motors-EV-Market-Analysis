@@ -46,21 +46,9 @@ Create a dashboard following the stakeholder mock-up, ensuring it is self-explan
 
 8. What is the projected number of EV sales (including 2-wheelers and 4wheelers) for the top 10 states by penetration rate in 2030, based on the compounded annual    growth rate (CAGR) from previous years?
 
-   Key Business Questions And answers - [Link](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/Business%20Questions%20and%20Answer.pdf)
+* Key Business Questions And Answers - [Link](https://github.com/aniketsorte24/AtliQ-Motors-EV-Market-Analysis/blob/main/Business%20Questions%20and%20Answer.pdf)
 
----   
-
-## 🛠️ Tools & Technologies
-
-| Tool            | Purpose                                 |
-| --------------- | --------------------------------------- |
-| **Power BI**    | Interactive dashboard and visualization |
-| **DAX**         | Measures, KPIs and calculated metrics   |
-| **Power Query** | Data transformation and preparation     |
-| **Excel / CSV** | Data source and initial inspection      |
-| **GitHub**      | Project documentation and portfolio     |
-
----
+--
 
 ## 🗂️ Dataset
 
